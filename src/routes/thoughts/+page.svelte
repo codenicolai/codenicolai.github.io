@@ -20,6 +20,13 @@ import Seo from "$lib/components/Seo.svelte";
   <h1 class="detail-title">Thoughts</h1>
   <p class="detail-subtitle">Notes on tech, Javascript, and the job.</p>
 
+  <a href="{base}/thoughts/intuition-ui" class="post-item">
+    <span class="post-tag">Web Components · AI</span>
+    <h2 class="post-title">Intuition UI</h2>
+    <p class="post-date">December 16, 2026</p>
+  </a>
+
+
   <a href="{base}/thoughts/design-system-intro" class="post-item">
     <span class="post-tag">System Design</span>
     <h2 class="post-title">Getting started with system design</h2>
