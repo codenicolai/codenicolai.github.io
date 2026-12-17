@@ -6,16 +6,33 @@ import Seo from "$lib/components/Seo.svelte";
 const skillGroups = [
 	{
 		label: "Main Stack",
+		featured: true,
 		skills: [
-			{ name: "React", icon: "react", flag: null },
-			{ name: "Next.js", icon: "nextjs", flag: null },
-			{ name: "TypeScript", icon: "typescript", flag: null },
+			{ name: "FastAPI", icon: "fastapi", flag: null },
+			{ name: "Python", icon: "python", flag: null },
 			{ name: "Node.js", icon: "nodejs", flag: null },
+			{ name: "TypeScript", icon: "typescript", flag: null },
+			{ name: "React", icon: "react", flag: null },
 		],
 	},
 	{
-		label: "Other Frameworks",
+		label: "Cloud & Infrastructure",
+		featured: true,
 		skills: [
+			{ name: "Google Cloud (GCP)", icon: "gcp", flag: null },
+			{ name: "BigQuery", icon: "bigquery", flag: null },
+			{ name: "Spanner", icon: "spanner", flag: null },
+			{ name: "Terraform", icon: "terraform", flag: null },
+			{ name: "Kubernetes", icon: "kubernetes", flag: null },
+			{ name: "Kafka", icon: "kafka", flag: null },
+			{ name: "Redis", icon: "redis", flag: null },
+			{ name: "Docker", icon: "docker", flag: null },
+		],
+	},
+	{
+		label: "Frameworks",
+		skills: [
+			{ name: "Next.js", icon: "nextjs", flag: null },
 			{ name: "React Native", icon: "reactnative", flag: null },
 			{ name: "Nest.js", icon: "nestjs", flag: null },
 			{ name: "Svelte", icon: "svelte", flag: null },
@@ -44,18 +61,9 @@ const skillGroups = [
 		],
 	},
 	{
-		label: "Infrastructure & Systems",
-		skills: [
-			{ name: "Docker", icon: "docker", flag: null },
-			{ name: "Kubernetes", icon: "kubernetes", flag: null },
-			{ name: "Kafka", icon: "kafka", flag: null },
-			{ name: "Redis", icon: "redis", flag: null },
-			{ name: "System Design", icon: "systemdesign", flag: null },
-		],
-	},
-	{
 		label: "Tools & Practices",
 		skills: [
+			{ name: "System Design", icon: "systemdesign", flag: null },
 			{ name: "Git / GitHub", icon: "github", flag: null },
 			{ name: "Vite", icon: "vite", flag: null },
 			{ name: "Cucumber", icon: "cucumber", flag: null },
@@ -90,7 +98,7 @@ allSkills.forEach((skill, i) => {
 
 <Seo
   title="Skills"
-  description="React, React Native, TypeScript, Node.js, and the tools Leonardo Nicolai uses to build AI-integrated products."
+  description="FastAPI, Node.js, Google Cloud, BigQuery, Spanner, Terraform, Kubernetes, Kafka, Redis, and the rest of the stack Leonardo Nicolai uses to build AI-integrated products."
   path="/skills"
 />
 
@@ -105,11 +113,11 @@ allSkills.forEach((skill, i) => {
   <h1 class="detail-title">Skills</h1>
 
   <div class="detail-content">
-    <p class="intro">I'm a software engineer with 7+ years of experience building and leading scalable, AI-integrated products. From React/React Native frontends to Node.js/Express APIs and some SQL too. I'm experienced working on the design side too, which I really like.</p>
+    <p class="intro">I'm a software engineer with 7+ years of experience building and leading scalable, AI-integrated products. These days I spend most of my time on the backend and infrastructure side: FastAPI and Node.js services on Google Cloud, BigQuery and Spanner for data, Kafka and Redis in between, and Terraform and Kubernetes holding it all together. Before that I spent years on React and React Native, and I still enjoy the design side a lot.</p>
 
 
     {#each skillGroups as group}
-      <div class="skills-group">
+      <div class="skills-group" class:featured={group.featured}>
         <h3 class="group-label">{group.label}</h3>
         <div class="tags">
           {#each group.skills as skill}
@@ -117,7 +125,7 @@ allSkills.forEach((skill, i) => {
               {#if skill.flag}
                 <span class="tag-icon tag-flag">{skill.flag}</span>
               {:else if skill.icon}
-                <span class="tag-icon" class:tag-icon-colorful={group.label === 'Main Stack'} data-icon={skill.icon}>{@html skillIcons[skill.icon]}</span>
+                <span class="tag-icon" class:tag-icon-colorful={group.featured} data-icon={skill.icon}>{@html skillIcons[skill.icon]}</span>
               {/if}
               {skill.name}
             </span>
@@ -252,7 +260,27 @@ allSkills.forEach((skill, i) => {
 .tag-icon-colorful[data-icon="nextjs"] { color: var(--color-text); }
 .tag-icon-colorful[data-icon="typescript"] { color: #3178c6; }
 .tag-icon-colorful[data-icon="nodejs"] { color: #539e43; }
-.tag-icon-colorful[data-icon="python"] { color: #ffd43b; }
+.tag-icon-colorful[data-icon="python"] { color: #3776ab; }
+.tag-icon-colorful[data-icon="fastapi"] { color: #009688; }
+.tag-icon-colorful[data-icon="gcp"] { color: #4285f4; }
+.tag-icon-colorful[data-icon="bigquery"] { color: #669df6; }
+.tag-icon-colorful[data-icon="spanner"] { color: #4285f4; }
+.tag-icon-colorful[data-icon="terraform"] { color: #844fba; }
+.tag-icon-colorful[data-icon="kubernetes"] { color: #326ce5; }
+.tag-icon-colorful[data-icon="kafka"] { color: var(--color-text); }
+.tag-icon-colorful[data-icon="redis"] { color: #ff4438; }
+.tag-icon-colorful[data-icon="docker"] { color: #2496ed; }
+
+/* Featured groups: bigger badges */
+.featured .group-label { color: var(--color-sapphire); }
+.featured .tags { gap: 0.5rem; }
+.featured .tag {
+  font-size: 0.88rem;
+  padding: 0.45rem 1rem 0.45rem 0.75rem;
+  gap: 0.5rem;
+  border: 1px solid var(--color-border);
+}
+.featured .tag-icon { width: 17px; height: 17px; }
 .tag-flag {
   font-size: 0.85rem;
   line-height: 1;
