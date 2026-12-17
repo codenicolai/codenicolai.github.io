@@ -52,6 +52,20 @@ const certifications = [
 
     <div class="timeline">
       <div class="timeline-item">
+        <a class="timeline-logo" href="https://dynamox.net" target="_blank" rel="noopener noreferrer" aria-label="Dynamox website">
+          <img src="{base}/logos/dynamox.png" alt="Dynamox logo" />
+        </a>
+        <div class="timeline-body">
+          <div class="timeline-header">
+            <span class="company">Dynamox</span>
+            <span class="role">Software Engineer</span>
+            <span class="period">Sep 2026 – Present</span>
+          </div>
+          <p class="timeline-desc">Works on an alerting platform with around 120 million published alerts, building FastAPI and Node.js services on Google Cloud with BigQuery, Spanner, Kafka and Redis. Migrated a MongoDB collection to Spanner and set up AI agents integrated through MCP servers.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
         <a class="timeline-logo" href="https://atlasgov.com" target="_blank" rel="noopener noreferrer" aria-label="Atlas Governance website">
           <img src="{base}/logos/atlas-governance.jpeg" alt="Atlas Governance logo" />
         </a>
@@ -59,9 +73,9 @@ const certifications = [
           <div class="timeline-header">
             <span class="company">Atlas Governance</span>
             <span class="role">Technical Lead</span>
-            <span class="period">Jun 2022 – Present · Remote</span>
+            <span class="period">Jun 2022 – Aug 2026 · Remote</span>
           </div>
-          <p class="timeline-desc">Leads a team of 6 developers and QAs on a shareholder-management platform handling datasets of up to 500K shareholders, owning discovery, estimates, and delivery. Delivered 3 AI-powered integrations, translation, transcription, and summarization.</p>
+          <p class="timeline-desc">Led a team of 6 developers and QAs on a shareholder-management platform handling datasets of up to 500K shareholders, owning discovery, estimates, and delivery. Delivered 3 AI-powered integrations, translation, transcription, and summarization.</p>
         </div>
       </div>
 
