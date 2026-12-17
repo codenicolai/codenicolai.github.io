@@ -1,0 +1,72 @@
+<!doctype html>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="theme-color" content="#f8f8f8" />
+		<script>
+			try {
+				const saved = localStorage.getItem('theme');
+				const preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				const theme = saved || preferred;
+				document.documentElement.setAttribute('data-theme', theme);
+				const meta = document.querySelector('meta[name="theme-color"]');
+				if (meta) meta.setAttribute('content', theme === 'dark' ? '#404b54' : '#f8f8f8');
+			} catch(e) {}
+		</script>
+		
+		<link href="/_app/immutable/assets/0.CRxu39hj.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/13.C_FcnFtu.css" rel="stylesheet">
+		<link rel="modulepreload" href="/_app/immutable/entry/start.Bv2QSfun.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/B3ZD-apt.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/DArN1Mdx.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/qLDcXLeM.js">
+		<link rel="modulepreload" href="/_app/immutable/entry/app.Bv3E2dAU.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/Dp8P1QWF.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/BVE9ceWD.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/IlwYdEp4.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/CyUTiQYM.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/BFlDtO7w.js">
+		<link rel="modulepreload" href="/_app/immutable/nodes/0.BqzEw7ia.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/Dj4Ab-dW.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/qnfddLEX.js">
+		<link rel="modulepreload" href="/_app/immutable/nodes/13.Cf-hotUr.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/DTXcQHuv.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/Dz8v5cmU.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/CFRM1EbI.js"><!--12qhfyh--><link rel="icon" type="image/png" href="/_app/immutable/assets/favicon.DlsIElkM.png"/><!----><!--gsrl61--><meta name="description" content="Intuition UI, my undergrad thesis: Web Components written once, idiomatic in React, Vue and Svelte, with AI docs that took LLM-generated code from 3% to 74% correct."/> <link rel="canonical" href="https://codenicolai.github.io/thoughts/intuition-ui"/> <!--[!--><!--]--> <meta property="og:type" content="article"/> <meta property="og:site_name" content="Leonardo Nicolai"/> <meta property="og:title" content="Intuition UI — Leonardo Nicolai"/> <meta property="og:description" content="Intuition UI, my undergrad thesis: Web Components written once, idiomatic in React, Vue and Svelte, with AI docs that took LLM-generated code from 3% to 74% correct."/> <meta property="og:url" content="https://codenicolai.github.io/thoughts/intuition-ui"/> <meta property="og:image" content="https://codenicolai.github.io/thoughts/intuition-ui-frameworks.jpg"/> <meta name="twitter:card" content="summary_large_image"/> <meta name="twitter:title" content="Intuition UI — Leonardo Nicolai"/> <meta name="twitter:description" content="Intuition UI, my undergrad thesis: Web Components written once, idiomatic in React, Vue and Svelte, with AI docs that took LLM-generated code from 3% to 74% correct."/> <meta name="twitter:image" content="https://codenicolai.github.io/thoughts/intuition-ui-frameworks.jpg"/><!----><title>Intuition UI — Leonardo Nicolai</title>
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[--><!----><nav class="navbar svelte-12qhfyh"><button class="theme-toggle svelte-12qhfyh" aria-label="Toggle theme"><span class="icon-coin svelte-12qhfyh" style="transform: rotateY(0deg)"><!--[!--><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svelte-12qhfyh"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><!--]--></span></button> <a class="navbar-avatar svelte-12qhfyh" href="/contact-me" title="Contact me"><img src="/_app/immutable/assets/avatar.CKj9BhB0.png" alt="Avatar" class="svelte-12qhfyh"/></a></nav> <!----><!----> <main class="detail-container svelte-1lo031q"><a href="/thoughts" class="back-link svelte-1lo031q"><svg class="back-icon svelte-1lo031q" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M169.4 297.4C156.9 309.9 156.9 330.2 169.4 342.7L361.4 534.7C373.9 547.2 394.2 547.2 406.7 534.7C419.2 522.2 419.2 501.9 406.7 489.4L237.3 320L406.6 150.6C419.1 138.1 419.1 117.8 406.6 105.3C394.1 92.8 373.8 92.8 361.3 105.3L169.3 297.3z"></path></svg> back</a> <span class="post-tag svelte-1lo031q">Web Components · AI</span> <h1 class="post-title svelte-1lo031q">Intuition UI</h1> <p class="post-date svelte-1lo031q">December 16, 2026</p> <p class="post-body svelte-1lo031q">My undergrad thesis is finally done, and for once it's something I actually use: Intuition UI, a small library of web components that works the same way in React, Vue and Svelte, and that AI tools can use without making things up.</p> <p class="post-body svelte-1lo031q">It started with two annoyances. The first: component libraries usually belong to one framework. If you want the same button in Vue or Svelte, someone has to port it by hand, and those ports slowly drift apart.</p> <p class="post-body svelte-1lo031q">The second is AI. More and more UI code is written by a model, but a brand-new library isn't in its training data. So it guesses, and a guessed API looks fine right up until you run it.</p> <p class="post-body svelte-1lo031q">So the idea is simple: write each component once, and describe it once, in a single file. Everything else is generated from that file: the version for your framework, the types, and a short set of docs written for AI tools. Nothing is maintained twice, so nothing drifts.</p> <p class="post-body svelte-1lo031q">Getting started is one plugin in your Vite config:</p> <pre class="svelte-1lo031q"><code class="svelte-1lo031q">// vite.config.ts
+import intuition from 'intuition-ui/vite';
+
+export default defineConfig({
+  plugins: [react(), intuition()] // or vue(), sveltekit()
+});</code></pre> <p class="post-body svelte-1lo031q">After that, you write the code the way your framework likes it, and you get the exact same result:</p> <figure class="post-image svelte-1lo031q"><img src="/thoughts/intuition-ui-frameworks.jpg" alt="The same radio group and select written in React with onChange, in Vue with v-model and in Svelte with bind:value, each next to its production build, which looks identical in all three" class="svelte-1lo031q"/> <figcaption class="svelte-1lo031q">Same components in React, Vue and Svelte, each written the way that framework likes it. The rendered result is identical.</figcaption></figure> <p class="post-body svelte-1lo031q">It's light, too. The whole library is around 13 kB gzipped, the framework layer adds about 1 kB on top, and you can even drop it into a plain HTML page straight from a CDN.</p> <p class="post-body svelte-1lo031q">The part I was most curious about was the AI side, so I put it to the test. Seven models (Claude, GPT-5 and Gemini) got the same small tasks, like a sign-up form or a FAQ with a modal, in all three frameworks. Sometimes with no docs, sometimes with the raw description file, sometimes with the generated docs. An answer only counted if it compiled and actually worked in the browser.</p> <figure class="chart svelte-1lo031q" aria-label="Share of correct answers by documentation given to the model"><!--[--><div class="chart-row svelte-1lo031q"><span class="chart-label svelte-1lo031q">No docs</span> <div class="chart-track svelte-1lo031q"><div class="chart-bar svelte-1lo031q" style="width: 3%"></div></div> <span class="chart-value svelte-1lo031q">3%</span></div><div class="chart-row svelte-1lo031q"><span class="chart-label svelte-1lo031q">Raw manifest</span> <div class="chart-track svelte-1lo031q"><div class="chart-bar svelte-1lo031q" style="width: 41%"></div></div> <span class="chart-value svelte-1lo031q">41%</span></div><div class="chart-row svelte-1lo031q"><span class="chart-label svelte-1lo031q">Generated docs</span> <div class="chart-track svelte-1lo031q"><div class="chart-bar svelte-1lo031q" style="width: 74%"></div></div> <span class="chart-value svelte-1lo031q">74%</span></div><!--]--> <figcaption class="svelte-1lo031q">Answers that were fully correct, out of 126 per condition.</figcaption></figure> <p class="post-body svelte-1lo031q">With no docs, the models made things up most of the time. With the generated docs, just one answer out of 126 used something that doesn't exist. Same models, same prompts, only better reading material. My takeaway: if AI is going to write code with your library, the docs you write for it are part of your API.</p> <p class="post-body svelte-1lo031q">It's not magic, though. Web components cost a bit more to create than plain HTML elements, so a list with thousands of rows will feel it. On a normal screen, it's a couple of milliseconds. And since I wrote the test tasks myself, I'd love to see someone else try to break it.</p> <p class="post-body svelte-1lo031q">It's on npm as <code class="svelte-1lo031q">intuition-ui</code>, MIT licensed. <a href="https://www.npmjs.com/package/intuition-ui" target="_blank" rel="noopener noreferrer" class="post-link svelte-1lo031q">npm</a> · <a href="https://github.com/codenicolai/intuition" target="_blank" rel="noopener noreferrer" class="post-link svelte-1lo031q">GitHub →</a></p></main><!----><!----> <footer class="footer svelte-12qhfyh">© 2022 Leonardo Nicolai</footer><!----><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_w4mj1t = {
+						base: ""
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("/_app/immutable/entry/start.Bv2QSfun.js"),
+						import("/_app/immutable/entry/app.Bv3E2dAU.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 13],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
