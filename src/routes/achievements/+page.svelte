@@ -4,22 +4,28 @@ import Seo from "$lib/components/Seo.svelte";
 
 const rawAchievements = [
 	{
+		stat: "120M",
+		title: "Alerts on a High-Volume Data Platform",
+		tag: "Data · High Scale",
+		desc: "Work day to day on an alerting platform with around 120 million published alerts, where every query, schema change and data fix has to be planned for volume. Among other things, ran a backfill of nearly 20 million records to add a new field to historical data.",
+	},
+	{
+		stat: "",
+		title: "Autonomous Agents and MCP Integrations",
+		tag: "AI · Agents",
+		desc: "Set up autonomous AI agents and collaborative agent teams, configuring their skills and connecting them to MCP servers such as Google's and MongoDB's. Built an integrated workflow where the agents work across the whole stack, down to the frontend with mocks, while I coordinate the work.",
+	},
+	{
 		stat: "50%",
 		title: "Smaller Production Bundle",
 		tag: "Performance · Frontend",
 		desc: "Cut a Vite application's bundle size in half by auditing and removing barrel-file re-exports, improving load performance across the product.",
 	},
 	{
-		stat: "70%",
-		title: "Faster Complex Assembly Registration",
-		tag: "AI · Product",
-		desc: "Built an AI-powered feature that auto-generates shareholder assemblies from PDF documents, cutting registration time by up to 70% for complex assemblies.",
-	},
-	{
-		stat: "3 yrs",
+		stat: "4 yrs",
 		title: "Leading a High-Performance Team",
 		tag: "Leadership",
-		desc: "Led a team of 6 developers and QAs for 3 years as Technical Lead, driving discovery, estimates, and delivery in a fast-paced, high-performance environment.",
+		desc: "Led a team of 6 developers and QAs for 4 years as Technical Lead, driving discovery, estimates, and delivery in a fast-paced, high-performance environment.",
 	},
 	{
 		stat: "",
@@ -78,7 +84,7 @@ function countUp(node, { value, suffix, duration = 1800 }) {
 
 <Seo
   title="Achievements"
-  description="Numbers behind the work: performance wins, AI features, and leadership milestones from Leonardo Nicolai."
+  description="Numbers behind the work: high-scale data, performance wins, AI agents, and leadership milestones from Leonardo Nicolai."
   path="/achievements"
 />
 
